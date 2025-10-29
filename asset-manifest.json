@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/istelladikinova959-sketch/my-store-app.git/static/css/main.a94e5d1a.css",
+    "main.js": "/istelladikinova959-sketch/my-store-app.git/static/js/main.b7748143.js",
+    "index.html": "/istelladikinova959-sketch/my-store-app.git/index.html",
+    "main.a94e5d1a.css.map": "/istelladikinova959-sketch/my-store-app.git/static/css/main.a94e5d1a.css.map",
+    "main.b7748143.js.map": "/istelladikinova959-sketch/my-store-app.git/static/js/main.b7748143.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a94e5d1a.css",
+    "static/js/main.b7748143.js"
+  ]
+}
